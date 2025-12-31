@@ -63,6 +63,8 @@ Command executed from Kali Linux:
 ping 192.168.1.8
 ```
 
+![Ping Results](screenshots/ping-results.png)
+
 ### Observation
 
 * ICMP replies received
@@ -82,6 +84,8 @@ Command executed:
 ```
 nmap 192.168.1.8
 ```
+![Nmap Scan](screenshots/nmap-scan.png)
+
 
 ### Nmap Results Summary
 
